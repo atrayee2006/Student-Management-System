@@ -1,3 +1,5 @@
+![HTML](https://img.shields.io/badge/HTML-63.52%25-E34F26?style=for-the-badge&logo=html5)
+![Python](https://img.shields.io/badge/Python-36.48%25-3776AB?style=for-the-badge&logo=python)
 # 🎓 Student Management System
 
 A web-based Student Management System developed using Python Flask and MySQL. This application helps users manage student records through a simple and user-friendly web interface.
